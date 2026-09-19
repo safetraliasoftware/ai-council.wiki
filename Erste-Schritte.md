@@ -10,7 +10,7 @@ Alles dort lässt sich später unter [Einstellungen](Einstellungen) ändern. „
 |---|---|---|
 | **API** | Eigenen API-Key des Anbieters | Abrechnung über den Anbieter, pro Nutzung |
 | **lokal** | Installierte CLI plus Anmeldung/Abo des Herstellers | In der Regel über das bestehende Abo, kein Extra-Key in AI Council |
-| **Automatisch** | Bevorzugt den lokalen Agenten. Weicht nur auf die API aus, wenn du das Häkchen „Bei Automatisch auf die kostenpflichtige API ausweichen“ gesetzt hast. |
+| **Automatisch** | Bevorzugt den lokalen Agenten. Liegt ein API-Schlüssel vor, wird er genutzt, wenn der lokale Agent fehlt — auch ohne extra Fallback-Häkchen. |
 
 Mindestens ein funktionierender Weg reicht, um loszulegen. Für den [Workflow](Workflow) mit Implementer und Reviewer brauchst du zwei verschiedene Coding-Agenten (oder denselben Anbieter zweimal in unterschiedlichen Rollen, je nach Verfügbarkeit).
 

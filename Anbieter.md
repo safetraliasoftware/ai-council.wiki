@@ -28,4 +28,4 @@ Wenn eine gerade installierte CLI weiter als „nicht installiert“ gilt: Einst
 - [Vergleichen](Vergleichen), [Team](Team), [Council](Council): API- oder lokale Sitze, je nach Backend-Wahl.
 - [Coding](Coding) und [Workflow](Workflow)-Implementer/Reviewer/Challenger: immer der lokale CLI-Agent, mit deiner Anmeldung bei diesem Tool.
 
-Grok (xAI) nimmt seit v0.1.3 an allen diesen Pfaden teil. PDFs lehnt die xAI-API ab — die App meldet das, statt still zu scheitern.
+Grok (xAI) nimmt seit v0.1.3 an allen diesen Pfaden teil. PDFs, GIF und WebP akzeptiert die xAI-API nicht — seit 0.1.4 überspringt Grok diese Dateien mit einem Hinweis, statt den ganzen Lauf abzubrechen.

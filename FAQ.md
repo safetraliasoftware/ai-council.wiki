@@ -2,7 +2,7 @@
 
 ## Die CLI ist installiert, die App sagt „nicht installiert“
 
-Einstellungen einmal neu öffnen oder die App neu starten. Der System-PATH wird sonst nicht neu gelesen. Nach `winget`-Installationen reicht ein reines Fenster-Fokussieren oft nicht.
+Zurück zur App wechseln — Status und System-PATH werden beim Fokus neu gelesen. Falls es danach immer noch nicht stimmt, die App einmal neu starten.
 
 ## Was ist der „erlaubte Bereich“ (Scope) eines Tasks?
 
@@ -30,7 +30,7 @@ Nein. Ursache beheben (Limit, Budget, Rechte) und **Nach Pause fortsetzen**. Das
 
 ## Grok nimmt keine PDFs
 
-Die xAI-API lehnt PDFs ab. Die App meldet das. Andere Anhänge (Text, Bilder je nach Anbieter, Git-Diff, Verlauf) funktionieren wie bei den übrigen Anbietern.
+Die xAI-API lehnt PDFs (und GIF/WebP) ab. Seit 0.1.4 überspringt Grok diese Dateien mit einem Hinweis; die anderen Sitze laufen weiter. Claude, ChatGPT und Gemini können PDFs als Anhang lesen.
 
 ## Anhänge
 

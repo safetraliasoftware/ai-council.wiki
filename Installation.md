@@ -8,8 +8,8 @@ Neueste Version: [github.com/safetraliasoftware/ai-council/releases/latest](http
 
 | Datei | Wann |
 |---|---|
-| `AI-Council-Setup-0.1.3.exe` | Normale Installation. Zielordner ist wählbar. |
-| `AI-Council-0.1.3.exe` | Portable. Kein Installer, direkt starten. |
+| `AI-Council-Setup-0.1.4.exe` | Normale Installation. Zielordner ist wählbar. |
+| `AI-Council-0.1.4.exe` | Portable. Kein Installer, direkt starten. |
 
 Zusätzlich liegen `latest.yml` und eine `.blockmap` in der Release — die braucht nur der Auto-Updater, nicht du.
 

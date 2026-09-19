@@ -2,7 +2,7 @@
 
 Windows-Desktop-App, mit der du **Claude**, **ChatGPT**, **Gemini** und **Grok** gemeinsam beauftragst — als API-Teilnehmer und als lokal angemeldete CLI-Agenten.
 
-Aktuelle Version: **[0.1.3](https://github.com/safetraliasoftware/ai-council/releases/tag/v0.1.3)** (19. September 2026)
+Aktuelle Version: **[0.1.4](https://github.com/safetraliasoftware/ai-council/releases/tag/v0.1.4)** (19. September 2026)
 
 - [Installer und portable Version herunterladen](https://github.com/safetraliasoftware/ai-council/releases/latest)
 - Quellcode: [safetraliasoftware/ai-council](https://github.com/safetraliasoftware/ai-council)

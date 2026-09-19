@@ -14,6 +14,6 @@ Einträge pflegst du in den [Einstellungen](Einstellungen). In Vergleich, Team u
 
 Im Workflow sitzt Company Truth zusätzlich in Planungs- und Ausführungskontexten.
 
-## Grenzen (Stand 0.1.3)
+## Grenzen (Stand 0.1.4)
 
 Company Truth ist ein einfaches CRUD: anlegen, anzeigen, löschen. Es gibt **keine** Versionierung und keine Vorschlagsfreigabe. Ändere Fakten bewusst — es gibt keinen Verlauf, den du zurückspielen könntest.
